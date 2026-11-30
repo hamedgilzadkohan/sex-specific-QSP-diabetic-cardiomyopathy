@@ -1,0 +1,6 @@
+function names = var_names()
+%QSP.VAR_NAMES  Names of the 19 state variables in model order.
+names = {'E2','ERb','PGC1a','Mito','ROS','MnSOD','dPsi', ...
+         'AMPK','FAO','GlucOx','Cer','ColX','Ee', ...
+         'NO','ET1','MRes','CFR','IMR','WS'};
+end

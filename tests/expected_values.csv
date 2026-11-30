@@ -1,0 +1,124 @@
+Check,File,Filter,Column,Expected,RelTol,AbsTol
+Baseline F-Pre-H CFR,Baseline_SteadyState.csv,State=F-Pre-H,CFR,3.5,2e-4,1e-6
+Baseline F-Pre-H IMR,Baseline_SteadyState.csv,State=F-Pre-H,IMR,7.01621,2e-4,1e-6
+Baseline F-Pre-H E/e',Baseline_SteadyState.csv,State=F-Pre-H,Ee,3.70866,2e-4,1e-6
+Baseline F-Pre-T2DM CFR,Baseline_SteadyState.csv,State=F-Pre-T2DM,CFR,1.0585,2e-4,1e-6
+Baseline F-Pre-T2DM IMR,Baseline_SteadyState.csv,State=F-Pre-T2DM,IMR,35.1626,2e-4,1e-6
+Baseline F-Pre-T2DM E/e',Baseline_SteadyState.csv,State=F-Pre-T2DM,Ee,14.2175,2e-4,1e-6
+Baseline F-Post-H CFR,Baseline_SteadyState.csv,State=F-Post-H,CFR,2.33763,2e-4,1e-6
+Baseline F-Post-H IMR,Baseline_SteadyState.csv,State=F-Post-H,IMR,15.6233,2e-4,1e-6
+Baseline F-Post-H E/e',Baseline_SteadyState.csv,State=F-Post-H,Ee,6.85057,2e-4,1e-6
+Baseline F-Post-T2DM CFR,Baseline_SteadyState.csv,State=F-Post-T2DM,CFR,0.375476,2e-4,1e-6
+Baseline F-Post-T2DM IMR,Baseline_SteadyState.csv,State=F-Post-T2DM,IMR,78.5164,2e-4,1e-6
+Baseline F-Post-T2DM E/e',Baseline_SteadyState.csv,State=F-Post-T2DM,Ee,19.8832,2e-4,1e-6
+Baseline F-Post-T2DM ceramide,Baseline_SteadyState.csv,State=F-Post-T2DM,Cer,6.07607,2e-4,1e-6
+Baseline F-Post-T2DM PGC-1a (fold),Baseline_SteadyState.csv,State=F-Post-T2DM,PGC1a_rel,0.37221,2e-4,1e-6
+Baseline M-H CFR,Baseline_SteadyState.csv,State=M-H,CFR,2.59998,2e-4,1e-6
+Baseline M-H IMR,Baseline_SteadyState.csv,State=M-H,IMR,12.5326,2e-4,1e-6
+Baseline M-H E/e',Baseline_SteadyState.csv,State=M-H,Ee,4.84171,2e-4,1e-6
+Baseline M-T2DM CFR,Baseline_SteadyState.csv,State=M-T2DM,CFR,0.676636,2e-4,1e-6
+Baseline M-T2DM IMR,Baseline_SteadyState.csv,State=M-T2DM,IMR,48.9824,2e-4,1e-6
+Baseline M-T2DM E/e',Baseline_SteadyState.csv,State=M-T2DM,Ee,16.3036,2e-4,1e-6
+Arm E2 F-Pre-T2DM CFR,Interventions_Results.csv,State=F-Pre-T2DM;Abbrev=E2,CFR,2.19645,2e-4,1e-6
+Arm ARNI F-Pre-T2DM IMR,Interventions_Results.csv,State=F-Pre-T2DM;Abbrev=ARNI,IMR_U,24.9544,2e-4,1e-6
+Arm S+E2 F-Pre-T2DM CFR,Interventions_Results.csv,State=F-Pre-T2DM;Abbrev=S+E2,CFR,2.98603,2e-4,1e-6
+Arm S+G F-Pre-T2DM CFR,Interventions_Results.csv,State=F-Pre-T2DM;Abbrev=S+G,CFR,2.70002,2e-4,1e-6
+Arm SGLT2i F-Post-T2DM CFR,Interventions_Results.csv,State=F-Post-T2DM;Abbrev=SGLT2i,CFR,0.488232,2e-4,1e-6
+Arm SGLT2i F-Post-T2DM IMR,Interventions_Results.csv,State=F-Post-T2DM;Abbrev=SGLT2i,IMR_U,61.4138,2e-4,1e-6
+Arm GLP-1 RA F-Post-T2DM CFR,Interventions_Results.csv,State=F-Post-T2DM;Abbrev=GLP-1 RA,CFR,0.513435,2e-4,1e-6
+Arm GLP-1 RA F-Post-T2DM IMR,Interventions_Results.csv,State=F-Post-T2DM;Abbrev=GLP-1 RA,IMR_U,58.4326,2e-4,1e-6
+Arm E2 F-Post-T2DM CFR,Interventions_Results.csv,State=F-Post-T2DM;Abbrev=E2,CFR,0.663692,2e-4,1e-6
+Arm E2 F-Post-T2DM IMR,Interventions_Results.csv,State=F-Post-T2DM;Abbrev=E2,IMR_U,50.1914,2e-4,1e-6
+Arm ARNI F-Post-T2DM CFR,Interventions_Results.csv,State=F-Post-T2DM;Abbrev=ARNI,CFR,0.495226,2e-4,1e-6
+Arm ARNI F-Post-T2DM IMR,Interventions_Results.csv,State=F-Post-T2DM;Abbrev=ARNI,IMR_U,57.9275,2e-4,1e-6
+Arm S+E2 F-Post-T2DM CFR,Interventions_Results.csv,State=F-Post-T2DM;Abbrev=S+E2,CFR,0.96017,2e-4,1e-6
+Arm S+E2 F-Post-T2DM IMR,Interventions_Results.csv,State=F-Post-T2DM;Abbrev=S+E2,IMR_U,36.1786,2e-4,1e-6
+Arm S+G F-Post-T2DM CFR,Interventions_Results.csv,State=F-Post-T2DM;Abbrev=S+G,CFR,0.688992,2e-4,1e-6
+Arm S+G F-Post-T2DM IMR,Interventions_Results.csv,State=F-Post-T2DM;Abbrev=S+G,IMR_U,44.2863,2e-4,1e-6
+Arm SGLT2i M-T2DM CFR,Interventions_Results.csv,State=M-T2DM;Abbrev=SGLT2i,CFR,0.973649,2e-4,1e-6
+Arm SGLT2i M-T2DM IMR,Interventions_Results.csv,State=M-T2DM;Abbrev=SGLT2i,IMR_U,35.4009,2e-4,1e-6
+Arm GLP-1 RA M-T2DM CFR,Interventions_Results.csv,State=M-T2DM;Abbrev=GLP-1 RA,CFR,1.00989,2e-4,1e-6
+Arm GLP-1 RA M-T2DM IMR,Interventions_Results.csv,State=M-T2DM;Abbrev=GLP-1 RA,IMR_U,34.1354,2e-4,1e-6
+Arm E2 M-T2DM CFR,Interventions_Results.csv,State=M-T2DM;Abbrev=E2,CFR,1.36183,2e-4,1e-6
+Arm E2 M-T2DM IMR,Interventions_Results.csv,State=M-T2DM;Abbrev=E2,IMR_U,31.1541,2e-4,1e-6
+Arm ARNI M-T2DM CFR,Interventions_Results.csv,State=M-T2DM;Abbrev=ARNI,CFR,0.917082,2e-4,1e-6
+Arm ARNI M-T2DM IMR,Interventions_Results.csv,State=M-T2DM;Abbrev=ARNI,IMR_U,35.2537,2e-4,1e-6
+Arm S+E2 M-T2DM CFR,Interventions_Results.csv,State=M-T2DM;Abbrev=S+E2,CFR,2.08762,2e-4,1e-6
+Arm S+E2 M-T2DM IMR,Interventions_Results.csv,State=M-T2DM;Abbrev=S+E2,IMR_U,21.59,2e-4,1e-6
+Arm S+G M-T2DM CFR,Interventions_Results.csv,State=M-T2DM;Abbrev=S+G,CFR,1.51427,2e-4,1e-6
+Arm S+G M-T2DM IMR,Interventions_Results.csv,State=M-T2DM;Abbrev=S+G,IMR_U,22.9002,2e-4,1e-6
+Equal increments (F-Post-T2DM) in F-Post-T2DM dCFR%,Interventions_EqualIncrement.csv,Increment_source=F-Post-T2DM;State=F-Post-T2DM,dCFR_pct,76.7602,1e-3,1e-3
+Equal increments (F-Post-T2DM) in M-T2DM dCFR%,Interventions_EqualIncrement.csv,Increment_source=F-Post-T2DM;State=M-T2DM,dCFR_pct,70.8902,1e-3,1e-3
+Equal increments (M-T2DM) in F-Post-T2DM dCFR%,Interventions_EqualIncrement.csv,Increment_source=M-T2DM;State=F-Post-T2DM,dCFR_pct,110.025,1e-3,1e-3
+Equal increments (M-T2DM) in M-T2DM dCFR%,Interventions_EqualIncrement.csv,Increment_source=M-T2DM;State=M-T2DM,dCFR_pct,101.265,1e-3,1e-3
+Local SI CFR_max on CFR (F-Post-T2DM),Sensitivity_Local.csv,State=F-Post-T2DM;Parameter=CFR_max;Output=CFR,SI_central,1,1e-3,1e-3
+Local SI k_CFR_deg on CFR (F-Post-T2DM),Sensitivity_Local.csv,State=F-Post-T2DM;Parameter=k_CFR_deg;Output=CFR,SI_central,0.893132,1e-3,1e-3
+Local SI k_CFR_MRes on CFR (F-Post-T2DM),Sensitivity_Local.csv,State=F-Post-T2DM;Parameter=k_CFR_MRes;Output=CFR,SI_central,-0.884392,1e-3,1e-3
+Local SI k_IMR_deg on IMR (F-Post-T2DM),Sensitivity_Local.csv,State=F-Post-T2DM;Parameter=k_IMR_deg;Output=IMR,SI_central,-1.04167,1e-3,1e-3
+Local SI k_IMR_MRes on IMR (F-Post-T2DM),Sensitivity_Local.csv,State=F-Post-T2DM;Parameter=k_IMR_MRes;Output=IMR,SI_central,0.662352,1e-3,1e-3
+Swap variant A CFR estrogen-block %,Swap_Decomposition.csv,Variant=A;Output=CFR,Estrogen_pct,70.5774,1e-3,1e-2
+Swap variant A IMR estrogen-block %,Swap_Decomposition.csv,Variant=A;Output=IMR,Estrogen_pct,68.7805,1e-3,1e-2
+Swap variant B CFR estrogen-block %,Swap_Decomposition.csv,Variant=B;Output=CFR,Estrogen_pct,75.5679,1e-3,1e-2
+Swap variant B IMR estrogen-block %,Swap_Decomposition.csv,Variant=B;Output=IMR,Estrogen_pct,74.857,1e-3,1e-2
+Swap variant C CFR estrogen-block %,Swap_Decomposition.csv,Variant=C;Output=CFR,Estrogen_pct,94.5207,1e-3,1e-2
+Swap variant C IMR estrogen-block %,Swap_Decomposition.csv,Variant=C;Output=IMR,Estrogen_pct,93.7483,1e-3,1e-2
+Shapley Vascular scalars CFR %,Swap_Shapley5.csv,"Group=Vascular scalars (eNOS_activity, vasc_estrogen)",CFR_pct,48.6394,1e-3,1e-2
+Shapley Vascular scalars IMR %,Swap_Shapley5.csv,"Group=Vascular scalars (eNOS_activity, vasc_estrogen)",IMR_pct,41.522,1e-3,1e-2
+Shapley Receptor axis CFR %,Swap_Shapley5.csv,"Group=Receptor axis (E2_ss, k_ERb_sens)",CFR_pct,18.4751,1e-3,1e-2
+Shapley Receptor axis IMR %,Swap_Shapley5.csv,"Group=Receptor axis (E2_ss, k_ERb_sens)",IMR_pct,22.3586,1e-3,1e-2
+Shapley Estrogen protection CFR %,Swap_Shapley5.csv,Group=Estrogen protection (estrogen_prot),CFR_pct,3.77613,1e-3,1e-2
+Shapley Estrogen protection IMR %,Swap_Shapley5.csv,Group=Estrogen protection (estrogen_prot),IMR_pct,4.87767,1e-3,1e-2
+Shapley Menopause-shared stressors CFR %,Swap_Shapley5.csv,Group=Menopause-shared stressors,CFR_pct,23.843,1e-3,1e-2
+Shapley Menopause-shared stressors IMR %,Swap_Shapley5.csv,Group=Menopause-shared stressors,IMR_pct,24.9825,1e-3,1e-2
+Shapley Diabetes amplifier CFR %,Swap_Shapley5.csv,Group=Diabetes amplifier (T2DM_factor),CFR_pct,5.26638,1e-3,1e-2
+Shapley Diabetes amplifier IMR %,Swap_Shapley5.csv,Group=Diabetes amplifier (T2DM_factor),IMR_pct,6.25924,1e-3,1e-2
+MC paired F-Pre-H median CFR,MC_Summary.csv,Design=paired;State=F-Pre-H;Output=CFR,Median,3.5,1e-4,1e-6
+MC paired F-Pre-H rejected runs,MC_Summary.csv,Design=paired;State=F-Pre-H;Output=CFR,N_failed,0,0,0
+MC paired F-Pre-H median IMR,MC_Summary.csv,Design=paired;State=F-Pre-H;Output=IMR,Median,9.13248,1e-4,1e-6
+MC paired F-Pre-T2DM median CFR,MC_Summary.csv,Design=paired;State=F-Pre-T2DM;Output=CFR,Median,1.04292,1e-4,1e-6
+MC paired F-Pre-T2DM rejected runs,MC_Summary.csv,Design=paired;State=F-Pre-T2DM;Output=CFR,N_failed,0,0,0
+MC paired F-Pre-T2DM median IMR,MC_Summary.csv,Design=paired;State=F-Pre-T2DM;Output=IMR,Median,36.0796,1e-4,1e-6
+MC paired F-Post-H median CFR,MC_Summary.csv,Design=paired;State=F-Post-H;Output=CFR,Median,2.22255,1e-4,1e-6
+MC paired F-Post-H rejected runs,MC_Summary.csv,Design=paired;State=F-Post-H;Output=CFR,N_failed,0,0,0
+MC paired F-Post-H median IMR,MC_Summary.csv,Design=paired;State=F-Post-H;Output=IMR,Median,17.158,1e-4,1e-6
+MC paired F-Post-T2DM median CFR,MC_Summary.csv,Design=paired;State=F-Post-T2DM;Output=CFR,Median,0.366721,1e-4,1e-6
+MC paired F-Post-T2DM CFR P2.5,MC_Summary.csv,Design=paired;State=F-Post-T2DM;Output=CFR,P2.5,0.148452,1e-4,1e-6
+MC paired F-Post-T2DM CFR P97.5,MC_Summary.csv,Design=paired;State=F-Post-T2DM;Output=CFR,P97.5,0.799528,1e-4,1e-6
+MC paired F-Post-T2DM severe CMD fraction,MC_Summary.csv,Design=paired;State=F-Post-T2DM;Output=CFR,Frac_SevereCMD,1,1e-6,1e-6
+MC paired F-Post-T2DM rejected runs,MC_Summary.csv,Design=paired;State=F-Post-T2DM;Output=CFR,N_failed,0,0,0
+MC paired F-Post-T2DM median IMR,MC_Summary.csv,Design=paired;State=F-Post-T2DM;Output=IMR,Median,83.0177,1e-4,1e-6
+MC paired F-Post-T2DM IMR P2.5,MC_Summary.csv,Design=paired;State=F-Post-T2DM;Output=IMR,P2.5,37.284,1e-4,1e-6
+MC paired F-Post-T2DM IMR P97.5,MC_Summary.csv,Design=paired;State=F-Post-T2DM;Output=IMR,P97.5,173.958,1e-4,1e-6
+MC paired M-H median CFR,MC_Summary.csv,Design=paired;State=M-H;Output=CFR,Median,2.34793,1e-4,1e-6
+MC paired M-H rejected runs,MC_Summary.csv,Design=paired;State=M-H;Output=CFR,N_failed,0,0,0
+MC paired M-H median IMR,MC_Summary.csv,Design=paired;State=M-H;Output=IMR,Median,15.3929,1e-4,1e-6
+MC paired M-T2DM median CFR,MC_Summary.csv,Design=paired;State=M-T2DM;Output=CFR,Median,0.656146,1e-4,1e-6
+MC paired M-T2DM CFR P2.5,MC_Summary.csv,Design=paired;State=M-T2DM;Output=CFR,P2.5,0.259345,1e-4,1e-6
+MC paired M-T2DM CFR P97.5,MC_Summary.csv,Design=paired;State=M-T2DM;Output=CFR,P97.5,1.51203,1e-4,1e-6
+MC paired M-T2DM severe CMD fraction,MC_Summary.csv,Design=paired;State=M-T2DM;Output=CFR,Frac_SevereCMD,0.979,1e-6,1e-6
+MC paired M-T2DM rejected runs,MC_Summary.csv,Design=paired;State=M-T2DM;Output=CFR,N_failed,0,0,0
+MC paired M-T2DM median IMR,MC_Summary.csv,Design=paired;State=M-T2DM;Output=IMR,Median,51.5618,1e-4,1e-6
+MC paired M-T2DM IMR P2.5,MC_Summary.csv,Design=paired;State=M-T2DM;Output=IMR,P2.5,22.5615,1e-4,1e-6
+MC paired M-T2DM IMR P97.5,MC_Summary.csv,Design=paired;State=M-T2DM;Output=IMR,P97.5,112.664,1e-4,1e-6
+MC independent F-Pre-H rejected runs,MC_Summary.csv,Design=independent;State=F-Pre-H;Output=CFR,N_failed,0,0,0
+MC independent F-Pre-T2DM rejected runs,MC_Summary.csv,Design=independent;State=F-Pre-T2DM;Output=CFR,N_failed,0,0,0
+MC independent F-Post-H rejected runs,MC_Summary.csv,Design=independent;State=F-Post-H;Output=CFR,N_failed,0,0,0
+MC independent F-Post-T2DM severe CMD fraction,MC_Summary.csv,Design=independent;State=F-Post-T2DM;Output=CFR,Frac_SevereCMD,1,1e-6,1e-6
+MC independent F-Post-T2DM rejected runs,MC_Summary.csv,Design=independent;State=F-Post-T2DM;Output=CFR,N_failed,0,0,0
+MC independent M-H rejected runs,MC_Summary.csv,Design=independent;State=M-H;Output=CFR,N_failed,0,0,0
+MC independent M-T2DM severe CMD fraction,MC_Summary.csv,Design=independent;State=M-T2DM;Output=CFR,Frac_SevereCMD,0.975,1e-6,1e-6
+MC independent M-T2DM rejected runs,MC_Summary.csv,Design=independent;State=M-T2DM;Output=CFR,N_failed,0,0,0
+MC paired_cv50 F-Pre-H rejected runs,MC_Summary.csv,Design=paired_cv50;State=F-Pre-H;Output=CFR,N_failed,0,0,0
+MC paired_cv50 F-Pre-T2DM rejected runs,MC_Summary.csv,Design=paired_cv50;State=F-Pre-T2DM;Output=CFR,N_failed,0,0,0
+MC paired_cv50 F-Post-H rejected runs,MC_Summary.csv,Design=paired_cv50;State=F-Post-H;Output=CFR,N_failed,0,0,0
+MC paired_cv50 F-Post-T2DM severe CMD fraction,MC_Summary.csv,Design=paired_cv50;State=F-Post-T2DM;Output=CFR,Frac_SevereCMD,0.954,1e-6,1e-6
+MC paired_cv50 F-Post-T2DM rejected runs,MC_Summary.csv,Design=paired_cv50;State=F-Post-T2DM;Output=CFR,N_failed,0,0,0
+MC paired_cv50 M-H rejected runs,MC_Summary.csv,Design=paired_cv50;State=M-H;Output=CFR,N_failed,0,0,0
+MC paired_cv50 M-T2DM severe CMD fraction,MC_Summary.csv,Design=paired_cv50;State=M-T2DM;Output=CFR,Frac_SevereCMD,0.878,1e-6,1e-6
+MC paired_cv50 M-T2DM rejected runs,MC_Summary.csv,Design=paired_cv50;State=M-T2DM;Output=CFR,N_failed,0,0,0
+MC paired CFR dominance %,MC_Comparison.csv,Design=paired;Output=CFR,Dominance_pct,100,1e-4,1e-3
+MC paired IMR dominance %,MC_Comparison.csv,Design=paired;Output=IMR,Dominance_pct,99.9,1e-4,1e-3
+MC independent CFR dominance %,MC_Comparison.csv,Design=independent;Output=CFR,Dominance_pct,84.0841,1e-4,1e-3
+MC independent IMR dominance %,MC_Comparison.csv,Design=independent;Output=IMR,Dominance_pct,79.4587,1e-4,1e-3
+MC paired_cv50 CFR dominance %,MC_Comparison.csv,Design=paired_cv50;Output=CFR,Dominance_pct,81,1e-4,1e-3
+MC paired_cv50 IMR dominance %,MC_Comparison.csv,Design=paired_cv50;Output=IMR,Dominance_pct,79.2,1e-4,1e-3

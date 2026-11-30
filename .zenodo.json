@@ -1,0 +1,16 @@
+{
+  "title": "Sex-specific QSP model of diabetic cardiomyopathy and coronary microvascular dysfunction (model v2.0)",
+  "upload_type": "software",
+  "version": "2.0",
+  "description": "MATLAB code, reference checks and full results for the three-layer, 19-equation quantitative systems pharmacology model of diabetic cardiomyopathy and coronary microvascular dysfunction in six sex-disease states (Soheili, Gilzad-Kohan, Lotfi; submitted to JACC: Advances). Run run_all.m to reproduce all results; see README.md.",
+  "notes": "Version 2.0 supersedes versions 1.0 and 1.1 (doi:10.5281/zenodo.19444327), whose numerical results should no longer be used.",
+  "creators": [
+    {"name": "Soheili, Marzieh", "affiliation": "College of Pharmacy, Western New England University", "orcid": "0000-0002-1170-2839"},
+    {"name": "Gilzad-Kohan, Hamed", "affiliation": "Massachusetts College of Pharmacy and Health Sciences", "orcid": "0000-0002-8028-0481"},
+    {"name": "Lotfi, Amir S.", "affiliation": "Baystate Health / UMass Chan Medical School", "orcid": "0000-0001-8154-8497"}
+  ],
+  "keywords": ["quantitative systems pharmacology", "diabetic cardiomyopathy", "coronary microvascular dysfunction", "sex differences", "MATLAB"],
+  "related_identifiers": [
+    {"identifier": "10.5281/zenodo.19444327", "relation": "isNewVersionOf", "resource_type": "software"}
+  ]
+}

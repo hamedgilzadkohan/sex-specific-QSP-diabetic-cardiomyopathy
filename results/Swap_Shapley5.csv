@@ -1,0 +1,6 @@
+Group,Parameters,CFR_contribution,CFR_pct,IMR_contribution,IMR_pct
+"Vascular scalars (eNOS_activity, vasc_estrogen)",eNOS_activity vasc_estrogen,-0.146482093,48.63937116,12.26312074,41.52204248
+"Receptor axis (E2_ss, k_ERb_sens)",E2_ss k_ERb_sens,-0.05563962158,18.47513338,6.603381514,22.3585736
+Estrogen protection (estrogen_prot),estrogen_prot,-0.0113721627,3.776126018,1.440572453,4.877674438
+Menopause-shared stressors,mito_stress ROS_drive T2DM_ins_res FA_overflow ET1_basal_mult,-0.07180541777,23.84298514,7.378324028,24.98247307
+Diabetes amplifier (T2DM_factor),T2DM_factor,-0.01586021728,5.266384302,1.84860299,6.259236413

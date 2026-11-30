@@ -1,0 +1,7 @@
+Design,Output,F_median,M_median,UI95_overlap,IQR_overlap,Dominance_pct,Dominance_definition
+paired,CFR,0.3667214947,0.6561459999,1,1,100,"F-Post-T2DM lower CFR, matched draws"
+paired,IMR,83.01773224,51.56178797,1,1,99.9,"F-Post-T2DM higher IMR, matched draws"
+independent,CFR,0.3689242947,0.6597910946,1,0,84.0841,"F-Post-T2DM lower CFR, all pairs"
+independent,IMR,83.24597704,51.89884357,1,1,79.4587,"F-Post-T2DM higher IMR, all pairs"
+paired_cv50,CFR,0.3059803225,0.5801293348,1,1,81,"F-Post-T2DM lower CFR, matched draws"
+paired_cv50,IMR,104.5047863,66.18383232,1,1,79.2,"F-Post-T2DM higher IMR, matched draws"

@@ -1,0 +1,261 @@
+Sex-specific QSP model of diabetic cardiomyopathy -- model v2.0
+Started: 30-Nov-2026 12:16:12
+MATLAB: 26.2.0.3386108 (R2026b)
+Computer: PCWIN64
+Installed products: Global Optimization Toolbox; MATLAB; Optimization Toolbox; SimBiology; Statistics and Machine Learning Toolbox
+
+== Script1_Baseline ==
+F-Pre-H      CFR 3.500  IMR 7.0 U  E/e' 3.71  Cer 1.93 uM  PGC-1a 1.00 x  Normal  (accepted 1, residual 3.4e-10/h)
+F-Pre-T2DM   CFR 1.058  IMR 35.2 U  E/e' 14.22  Cer 4.25 uM  PGC-1a 0.62 x  Severe CMD  (accepted 1, residual 4.9e-11/h)
+F-Post-H     CFR 2.338  IMR 15.6 U  E/e' 6.85  Cer 2.76 uM  PGC-1a 0.90 x  Borderline  (accepted 1, residual 2.4e-10/h)
+F-Post-T2DM  CFR 0.375  IMR 78.5 U  E/e' 19.88  Cer 6.08 uM  PGC-1a 0.37 x  Severe CMD  (accepted 1, residual 6.0e-11/h)
+M-H          CFR 2.600  IMR 12.5 U  E/e' 4.84  Cer 2.49 uM  PGC-1a 0.93 x  Normal  (accepted 1, residual 2.3e-10/h)
+M-T2DM       CFR 0.677  IMR 49.0 U  E/e' 16.30  Cer 4.62 uM  PGC-1a 0.54 x  Severe CMD  (accepted 1, residual 7.7e-11/h)
+Script1_Baseline done.
+
+== Script2_Interventions ==
+F-Pre-T2DM:
+  Vehicle  CFR 1.058 (+0.0%)  IMR 35.2 U (+0.0%)  E/e' 14.22  Severe CMD
+  SGLT2i   CFR 1.600 (+51.1%)  IMR 24.1 U (-31.5%)  E/e' 10.62  CMD
+  GLP-1 RA CFR 1.671 (+57.9%)  IMR 23.1 U (-34.3%)  E/e' 10.34  CMD
+  E2       CFR 2.196 (+107.5%)  IMR 22.9 U (-34.8%)  E/e' 12.69  Borderline
+  ARNI     CFR 1.446 (+36.6%)  IMR 25.0 U (-29.0%)  E/e' 10.48  Severe CMD
+  S+E2     CFR 2.986 (+182.1%)  IMR 15.5 U (-55.9%)  E/e' 9.01  Normal
+  S+G      CFR 2.700 (+155.1%)  IMR 13.0 U (-63.1%)  E/e' 5.68  Normal
+F-Post-T2DM:
+  Vehicle  CFR 0.375 (+0.0%)  IMR 78.5 U (+0.0%)  E/e' 19.88  Severe CMD
+  SGLT2i   CFR 0.488 (+30.0%)  IMR 61.4 U (-21.8%)  E/e' 16.68  Severe CMD
+  GLP-1 RA CFR 0.513 (+36.7%)  IMR 58.4 U (-25.6%)  E/e' 16.04  Severe CMD
+  E2       CFR 0.664 (+76.8%)  IMR 50.2 U (-36.1%)  E/e' 16.75  Severe CMD
+  ARNI     CFR 0.495 (+31.9%)  IMR 57.9 U (-26.2%)  E/e' 14.57  Severe CMD
+  S+E2     CFR 0.960 (+155.7%)  IMR 36.2 U (-53.9%)  E/e' 13.39  Severe CMD
+  S+G      CFR 0.689 (+83.5%)  IMR 44.3 U (-43.6%)  E/e' 13.12  Severe CMD
+M-T2DM:
+  Vehicle  CFR 0.677 (+0.0%)  IMR 49.0 U (+0.0%)  E/e' 16.30  Severe CMD
+  SGLT2i   CFR 0.974 (+43.9%)  IMR 35.4 U (-27.7%)  E/e' 13.04  Severe CMD
+  GLP-1 RA CFR 1.010 (+49.3%)  IMR 34.1 U (-30.3%)  E/e' 12.70  Severe CMD
+  E2       CFR 1.362 (+101.3%)  IMR 31.2 U (-36.4%)  E/e' 14.57  Severe CMD
+  ARNI     CFR 0.917 (+35.5%)  IMR 35.3 U (-28.0%)  E/e' 12.07  Severe CMD
+  S+E2     CFR 2.088 (+208.5%)  IMR 21.6 U (-55.9%)  E/e' 11.15  Borderline
+  S+G      CFR 1.514 (+123.8%)  IMR 22.9 U (-53.2%)  E/e' 9.10  CMD
+  Equal increments of F-Post-T2DM (+0.175 eNOS, +0.180 vasc. estrogen) in F-Post-T2DM: CFR 0.664 (+76.8%), IMR 50.2 U (-36.1%)
+  Equal increments of F-Post-T2DM (+0.175 eNOS, +0.180 vasc. estrogen) in M-T2DM     : CFR 1.156 (+70.9%), IMR 33.9 U (-30.8%)
+  Equal increments of M-T2DM (+0.275 eNOS, +0.270 vasc. estrogen) in F-Post-T2DM: CFR 0.789 (+110.0%), IMR 45.2 U (-42.5%)
+  Equal increments of M-T2DM (+0.275 eNOS, +0.270 vasc. estrogen) in M-T2DM     : CFR 1.362 (+101.3%), IMR 31.2 U (-36.4%)
+Script2_Interventions done.
+
+== Script3_Sensitivity ==
+  OAT F-Post-T2DM done
+  OAT M-T2DM done
+  OAT F-Pre-H done
+  OAT failed or non-converged runs: 0
+  Morris failed or non-converged steps: 0
+  Top CFR drivers (F-Post-T2DM, central SI):
+    CFR_max         +1.000  (+20%: +1.000, -20%: +1.000)
+    k_CFR_deg       +0.893  (+20%: +0.874, -20%: +0.912)
+    k_CFR_MRes      -0.884  (+20%: -0.733, -20%: -1.036)
+    k_MRes_deg      +0.740  (+20%: +0.732, -20%: +0.749)
+    k_MRes_ET1      -0.517  (+20%: -0.464, -20%: -0.569)
+    T2DM_factor     -0.483  (+20%: -0.434, -20%: -0.531)
+    k_ET1_deg       +0.477  (+20%: +0.434, -20%: +0.520)
+    k_MnSOD_deg     -0.454  (+20%: -0.395, -20%: -0.513)
+  Top IMR drivers (F-Post-T2DM, central SI):
+    k_IMR_deg       -1.042  (+20%: -0.833, -20%: -1.250)
+    k_IMR_MRes      +0.662  (+20%: +0.662, -20%: +0.662)
+    k_MRes_deg      -0.541  (+20%: -0.455, -20%: -0.627)
+    k_Col_deg       -0.527  (+20%: -0.422, -20%: -0.633)
+    T2DM_factor     +0.470  (+20%: +0.464, -20%: +0.476)
+    k_ROS_scav      -0.443  (+20%: -0.373, -20%: -0.513)
+    k_MnSOD_deg     +0.433  (+20%: +0.414, -20%: +0.451)
+    k_Cer_deg       -0.366  (+20%: -0.297, -20%: -0.435)
+Script3_Sensitivity done.
+
+== Script4_MonteCarlo ==
+  paired: 100/1000 draws
+  paired: 200/1000 draws
+  paired: 300/1000 draws
+  paired: 400/1000 draws
+  paired: 500/1000 draws
+  paired: 600/1000 draws
+  paired: 700/1000 draws
+  paired: 800/1000 draws
+  paired: 900/1000 draws
+  paired: 1000/1000 draws
+  paired: failed/non-converged runs per state: [0 0 0 0 0 0]
+  independent: 100/1000 draws
+  independent: 200/1000 draws
+  independent: 300/1000 draws
+  independent: 400/1000 draws
+  independent: 500/1000 draws
+  independent: 600/1000 draws
+  independent: 700/1000 draws
+  independent: 800/1000 draws
+  independent: 900/1000 draws
+  independent: 1000/1000 draws
+  independent: failed/non-converged runs per state: [0 0 0 0 0 0]
+  paired_cv50: 100/1000 draws
+  paired_cv50: 200/1000 draws
+  paired_cv50: 300/1000 draws
+  paired_cv50: 400/1000 draws
+  paired_cv50: 500/1000 draws
+  paired_cv50: 600/1000 draws
+  paired_cv50: 700/1000 draws
+  paired_cv50: 800/1000 draws
+  paired_cv50: 900/1000 draws
+  paired_cv50: 1000/1000 draws
+  paired_cv50: failed/non-converged runs per state: [0 0 0 0 0 0]
+  paired       CFR: F median 0.367, M median 0.656, 95%UI overlap 1, IQR overlap 1, F-Post-T2DM lower CFR, matched draws 100.0%
+  paired       IMR: F median 83.018, M median 51.562, 95%UI overlap 1, IQR overlap 1, F-Post-T2DM higher IMR, matched draws 99.9%
+  independent  CFR: F median 0.369, M median 0.660, 95%UI overlap 1, IQR overlap 0, F-Post-T2DM lower CFR, all pairs 84.1%
+  independent  IMR: F median 83.246, M median 51.899, 95%UI overlap 1, IQR overlap 1, F-Post-T2DM higher IMR, all pairs 79.5%
+  paired_cv50  CFR: F median 0.306, M median 0.580, 95%UI overlap 1, IQR overlap 1, F-Post-T2DM lower CFR, matched draws 81.0%
+  paired_cv50  IMR: F median 104.505, M median 66.184, 95%UI overlap 1, IQR overlap 1, F-Post-T2DM higher IMR, matched draws 79.2%
+Script4_MonteCarlo done.
+
+== Script5_ParameterSwap ==
+  Variant A CFR: gap -0.301; estrogen block -0.213 (70.6%), diabetes block -0.089 (29.4%)
+  Variant A IMR: gap 29.534; estrogen block 20.314 (68.8%), diabetes block 9.220 (31.2%)
+  Variant B CFR: gap -0.301; estrogen block -0.228 (75.6%), diabetes block -0.074 (24.4%)
+  Variant B IMR: gap 29.534; estrogen block 22.108 (74.9%), diabetes block 7.426 (25.1%)
+  Variant C CFR: gap -0.301; estrogen block -0.285 (94.5%), diabetes block -0.017 (5.5%)
+  Variant C IMR: gap 29.534; estrogen block 27.688 (93.7%), diabetes block 1.846 (6.3%)
+  Shapley Vascular scalars (eNOS_activity, vasc_estrogen)  CFR  48.6%  IMR  41.5%
+  Shapley Receptor axis (E2_ss, k_ERb_sens)                CFR  18.5%  IMR  22.4%
+  Shapley Estrogen protection (estrogen_prot)              CFR   3.8%  IMR   4.9%
+  Shapley Menopause-shared stressors                       CFR  23.8%  IMR  25.0%
+  Shapley Diabetes amplifier (T2DM_factor)                 CFR   5.3%  IMR   6.3%
+Script5_ParameterSwap done.
+
+==== SUMMARY ====
+Script1_Baseline         OK         0.9 min
+Script2_Interventions    OK         0.4 min
+Script3_Sensitivity      OK         0.7 min
+Script4_MonteCarlo       OK         4.5 min
+Script5_ParameterSwap    OK         0.0 min
+
+==== NUMERICAL VERIFICATION ====
+  pass Baseline F-Pre-H CFR                           expected 3.5          observed 3.5          
+  pass Baseline F-Pre-H IMR                           expected 7.01621      observed 7.01621      
+  pass Baseline F-Pre-H E/e'                          expected 3.70866      observed 3.70866      
+  pass Baseline F-Pre-T2DM CFR                        expected 1.0585       observed 1.0585       
+  pass Baseline F-Pre-T2DM IMR                        expected 35.1626      observed 35.1626      
+  pass Baseline F-Pre-T2DM E/e'                       expected 14.2175      observed 14.2175      
+  pass Baseline F-Post-H CFR                          expected 2.33763      observed 2.33763      
+  pass Baseline F-Post-H IMR                          expected 15.6233      observed 15.6233      
+  pass Baseline F-Post-H E/e'                         expected 6.85057      observed 6.85057      
+  pass Baseline F-Post-T2DM CFR                       expected 0.375476     observed 0.375476     
+  pass Baseline F-Post-T2DM IMR                       expected 78.5164      observed 78.5164      
+  pass Baseline F-Post-T2DM E/e'                      expected 19.8832      observed 19.8832      
+  pass Baseline F-Post-T2DM ceramide                  expected 6.07607      observed 6.07607      
+  pass Baseline F-Post-T2DM PGC-1a (fold)             expected 0.37221      observed 0.37221      
+  pass Baseline M-H CFR                               expected 2.59998      observed 2.59998      
+  pass Baseline M-H IMR                               expected 12.5326      observed 12.5326      
+  pass Baseline M-H E/e'                              expected 4.84171      observed 4.84171      
+  pass Baseline M-T2DM CFR                            expected 0.676636     observed 0.676636     
+  pass Baseline M-T2DM IMR                            expected 48.9824      observed 48.9824      
+  pass Baseline M-T2DM E/e'                           expected 16.3036      observed 16.3036      
+  pass Arm E2 F-Pre-T2DM CFR                          expected 2.19645      observed 2.19645      
+  pass Arm ARNI F-Pre-T2DM IMR                        expected 24.9544      observed 24.9544      
+  pass Arm S+E2 F-Pre-T2DM CFR                        expected 2.98603      observed 2.98603      
+  pass Arm S+G F-Pre-T2DM CFR                         expected 2.70002      observed 2.70002      
+  pass Arm SGLT2i F-Post-T2DM CFR                     expected 0.488232     observed 0.488232     
+  pass Arm SGLT2i F-Post-T2DM IMR                     expected 61.4138      observed 61.4138      
+  pass Arm GLP-1 RA F-Post-T2DM CFR                   expected 0.513435     observed 0.513435     
+  pass Arm GLP-1 RA F-Post-T2DM IMR                   expected 58.4326      observed 58.4326      
+  pass Arm E2 F-Post-T2DM CFR                         expected 0.663692     observed 0.663692     
+  pass Arm E2 F-Post-T2DM IMR                         expected 50.1914      observed 50.1914      
+  pass Arm ARNI F-Post-T2DM CFR                       expected 0.495226     observed 0.495226     
+  pass Arm ARNI F-Post-T2DM IMR                       expected 57.9275      observed 57.9275      
+  pass Arm S+E2 F-Post-T2DM CFR                       expected 0.96017      observed 0.96017      
+  pass Arm S+E2 F-Post-T2DM IMR                       expected 36.1786      observed 36.1786      
+  pass Arm S+G F-Post-T2DM CFR                        expected 0.688992     observed 0.688992     
+  pass Arm S+G F-Post-T2DM IMR                        expected 44.2863      observed 44.2863      
+  pass Arm SGLT2i M-T2DM CFR                          expected 0.973649     observed 0.973649     
+  pass Arm SGLT2i M-T2DM IMR                          expected 35.4009      observed 35.4009      
+  pass Arm GLP-1 RA M-T2DM CFR                        expected 1.00989      observed 1.00989      
+  pass Arm GLP-1 RA M-T2DM IMR                        expected 34.1354      observed 34.1354      
+  pass Arm E2 M-T2DM CFR                              expected 1.36183      observed 1.36183      
+  pass Arm E2 M-T2DM IMR                              expected 31.1541      observed 31.1541      
+  pass Arm ARNI M-T2DM CFR                            expected 0.917082     observed 0.917082     
+  pass Arm ARNI M-T2DM IMR                            expected 35.2537      observed 35.2537      
+  pass Arm S+E2 M-T2DM CFR                            expected 2.08762      observed 2.08762      
+  pass Arm S+E2 M-T2DM IMR                            expected 21.59        observed 21.59        
+  pass Arm S+G M-T2DM CFR                             expected 1.51427      observed 1.51427      
+  pass Arm S+G M-T2DM IMR                             expected 22.9002      observed 22.9002      
+  pass Equal increments (F-Post-T2DM) in F-Post-T2DM dCFR% expected 76.7602      observed 76.7602      
+  pass Equal increments (F-Post-T2DM) in M-T2DM dCFR% expected 70.8902      observed 70.8902      
+  pass Equal increments (M-T2DM) in F-Post-T2DM dCFR% expected 110.025      observed 110.025      
+  pass Equal increments (M-T2DM) in M-T2DM dCFR%      expected 101.265      observed 101.265      
+  pass Local SI CFR_max on CFR (F-Post-T2DM)          expected 1            observed 1            
+  pass Local SI k_CFR_deg on CFR (F-Post-T2DM)        expected 0.893132     observed 0.893132     
+  pass Local SI k_CFR_MRes on CFR (F-Post-T2DM)       expected -0.884392    observed -0.884392    
+  pass Local SI k_IMR_deg on IMR (F-Post-T2DM)        expected -1.04167     observed -1.04167     
+  pass Local SI k_IMR_MRes on IMR (F-Post-T2DM)       expected 0.662352     observed 0.662352     
+  pass Swap variant A CFR estrogen-block %            expected 70.5774      observed 70.5774      
+  pass Swap variant A IMR estrogen-block %            expected 68.7805      observed 68.7805      
+  pass Swap variant B CFR estrogen-block %            expected 75.5679      observed 75.5679      
+  pass Swap variant B IMR estrogen-block %            expected 74.857       observed 74.857       
+  pass Swap variant C CFR estrogen-block %            expected 94.5207      observed 94.5207      
+  pass Swap variant C IMR estrogen-block %            expected 93.7483      observed 93.7483      
+  pass Shapley Vascular scalars CFR %                 expected 48.6394      observed 48.6394      
+  pass Shapley Vascular scalars IMR %                 expected 41.522       observed 41.522       
+  pass Shapley Receptor axis CFR %                    expected 18.4751      observed 18.4751      
+  pass Shapley Receptor axis IMR %                    expected 22.3586      observed 22.3586      
+  pass Shapley Estrogen protection CFR %              expected 3.77613      observed 3.77613      
+  pass Shapley Estrogen protection IMR %              expected 4.87767      observed 4.87767      
+  pass Shapley Menopause-shared stressors CFR %       expected 23.843       observed 23.843       
+  pass Shapley Menopause-shared stressors IMR %       expected 24.9825      observed 24.9825      
+  pass Shapley Diabetes amplifier CFR %               expected 5.26638      observed 5.26638      
+  pass Shapley Diabetes amplifier IMR %               expected 6.25924      observed 6.25924      
+  pass MC paired F-Pre-H median CFR                   expected 3.5          observed 3.5          
+  pass MC paired F-Pre-H rejected runs                expected 0            observed 0            
+  pass MC paired F-Pre-H median IMR                   expected 9.13248      observed 9.13248      
+  pass MC paired F-Pre-T2DM median CFR                expected 1.04292      observed 1.04292      
+  pass MC paired F-Pre-T2DM rejected runs             expected 0            observed 0            
+  pass MC paired F-Pre-T2DM median IMR                expected 36.0796      observed 36.0796      
+  pass MC paired F-Post-H median CFR                  expected 2.22255      observed 2.22255      
+  pass MC paired F-Post-H rejected runs               expected 0            observed 0            
+  pass MC paired F-Post-H median IMR                  expected 17.158       observed 17.158       
+  pass MC paired F-Post-T2DM median CFR               expected 0.366721     observed 0.366721     
+  pass MC paired F-Post-T2DM CFR P2.5                 expected 0.148452     observed 0.148452     
+  pass MC paired F-Post-T2DM CFR P97.5                expected 0.799528     observed 0.799528     
+  pass MC paired F-Post-T2DM severe CMD fraction      expected 1            observed 1            
+  pass MC paired F-Post-T2DM rejected runs            expected 0            observed 0            
+  pass MC paired F-Post-T2DM median IMR               expected 83.0177      observed 83.0177      
+  pass MC paired F-Post-T2DM IMR P2.5                 expected 37.284       observed 37.284       
+  pass MC paired F-Post-T2DM IMR P97.5                expected 173.958      observed 173.958      
+  pass MC paired M-H median CFR                       expected 2.34793      observed 2.34793      
+  pass MC paired M-H rejected runs                    expected 0            observed 0            
+  pass MC paired M-H median IMR                       expected 15.3929      observed 15.3929      
+  pass MC paired M-T2DM median CFR                    expected 0.656146     observed 0.656146     
+  pass MC paired M-T2DM CFR P2.5                      expected 0.259345     observed 0.259345     
+  pass MC paired M-T2DM CFR P97.5                     expected 1.51203      observed 1.51203      
+  pass MC paired M-T2DM severe CMD fraction           expected 0.979        observed 0.979        
+  pass MC paired M-T2DM rejected runs                 expected 0            observed 0            
+  pass MC paired M-T2DM median IMR                    expected 51.5618      observed 51.5618      
+  pass MC paired M-T2DM IMR P2.5                      expected 22.5615      observed 22.5615      
+  pass MC paired M-T2DM IMR P97.5                     expected 112.664      observed 112.664      
+  pass MC independent F-Pre-H rejected runs           expected 0            observed 0            
+  pass MC independent F-Pre-T2DM rejected runs        expected 0            observed 0            
+  pass MC independent F-Post-H rejected runs          expected 0            observed 0            
+  pass MC independent F-Post-T2DM severe CMD fraction expected 1            observed 1            
+  pass MC independent F-Post-T2DM rejected runs       expected 0            observed 0            
+  pass MC independent M-H rejected runs               expected 0            observed 0            
+  pass MC independent M-T2DM severe CMD fraction      expected 0.975        observed 0.975        
+  pass MC independent M-T2DM rejected runs            expected 0            observed 0            
+  pass MC paired_cv50 F-Pre-H rejected runs           expected 0            observed 0            
+  pass MC paired_cv50 F-Pre-T2DM rejected runs        expected 0            observed 0            
+  pass MC paired_cv50 F-Post-H rejected runs          expected 0            observed 0            
+  pass MC paired_cv50 F-Post-T2DM severe CMD fraction expected 0.954        observed 0.954        
+  pass MC paired_cv50 F-Post-T2DM rejected runs       expected 0            observed 0            
+  pass MC paired_cv50 M-H rejected runs               expected 0            observed 0            
+  pass MC paired_cv50 M-T2DM severe CMD fraction      expected 0.878        observed 0.878        
+  pass MC paired_cv50 M-T2DM rejected runs            expected 0            observed 0            
+  pass MC paired CFR dominance %                      expected 100          observed 100          
+  pass MC paired IMR dominance %                      expected 99.9         observed 99.9         
+  pass MC independent CFR dominance %                 expected 84.0841      observed 84.0841      
+  pass MC independent IMR dominance %                 expected 79.4587      observed 79.4587      
+  pass MC paired_cv50 CFR dominance %                 expected 81           observed 81           
+  pass MC paired_cv50 IMR dominance %                 expected 79.2         observed 79.2         
+Verification: 123 of 123 checks passed.
+Finished: 30-Nov-2026 12:22:45
