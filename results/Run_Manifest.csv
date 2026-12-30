@@ -1,6 +1,6 @@
 Script,Status,Minutes
-Script1_Baseline,OK,0.9311901867
-Script2_Interventions,OK,0.4019501167
-Script3_Sensitivity,OK,0.71955707
-Script4_MonteCarlo,OK,4.456256878
-Script5_ParameterSwap,OK,0.02648045667
+Script1_Baseline,OK,0.5615951183
+Script2_Interventions,OK,0.3737929617
+Script3_Sensitivity,OK,0.810972155
+Script4_MonteCarlo,OK,5.82482164
+Script5_ParameterSwap,OK,0.02939982667

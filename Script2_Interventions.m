@@ -102,7 +102,7 @@ end
 save(fullfile(outdir,'Interventions_E2_TimeCourse.mat'), 'tgrid', 'TCm', 'Yss');
 h = qsp.fig(6.2);
 P1 = {[0.10 0.62 0.37 0.27], [0.59 0.62 0.37 0.27], [0.10 0.22 0.37 0.27], [0.59 0.22 0.37 0.27]};
-spec = {17,'CFR',[2.5 2.0 1.5],{'--',':','-.'}; 18,'IMR (U)',[25 40],{'--','-.'};
+spec = {17,'CFR (model)',[2.5 2.0 1.5],{'--',':','-.'}; 18,'IMR (model U)',[25 40],{'--','-.'};
         13,'E/e'' (model units)',[14 15],{':','--'}; 14,'NO (\muM)',[],{}};
 for p = 1:4
     ax = subplot(2,2,p); hold(ax,'on');
@@ -137,11 +137,11 @@ for p = 1:2
     for k = 1:3, set(hb(k), 'FaceColor', S.colors(ds(k),:), 'EdgeColor', [0 0 0], 'LineWidth', 0.5); end
     set(ax, 'XTick', 1:nA, 'XTickLabel', {D.abbrev}, 'XLim', [0.4 nA+0.6]);
     if p == 1
-        ylabel(ax,'CFR'); set(ax,'YLim',[0 3.6]);
+        ylabel(ax,'CFR (model)'); set(ax,'YLim',[0 3.6]);
         qsp.hline(ax,2.5,'--'); qsp.hline(ax,2.0,':'); qsp.hline(ax,1.5,'-.');
         legend(ax, hb, S.labels(ds), 'Location','northwest','Box','off','FontSize',9);
     else
-        ylabel(ax,'IMR (U)'); yl = get(ax,'YLim'); set(ax,'YLim',[0 yl(2)]);
+        ylabel(ax,'IMR (model U)'); yl = get(ax,'YLim'); set(ax,'YLim',[0 yl(2)]);
         qsp.hline(ax,25,'--'); qsp.hline(ax,40,'-.');
     end
     qsp.letter(ax, char('A'+p-1));
@@ -152,15 +152,36 @@ qsp.save_fig(h, figdir, 'Figure_2_Interventions_CFR_IMR');
 h = qsp.fig(6.0);
 for p = 1:2
     ax = subplot(2,1,p); hold(ax,'on');
-    M = zeros(nA-1, 3);
+    M = zeros(nA-1, 3); A = zeros(nA-1, 3);
     for a = 2:nA, for k = 1:3
         v = R(1,ds(k)).o; o = R(a,ds(k)).o;
-        if p == 1, M(a-1,k) = 100*(o.CFR/v.CFR - 1); else, M(a-1,k) = 100*(o.IMR/v.IMR - 1); end
+        if p == 1
+            M(a-1,k) = 100*(o.CFR/v.CFR - 1); A(a-1,k) = o.CFR - v.CFR;
+        else
+            M(a-1,k) = 100*(o.IMR/v.IMR - 1); A(a-1,k) = o.IMR - v.IMR;
+        end
     end, end
     hb = bar(ax, M, 0.85);
     for k = 1:3, set(hb(k), 'FaceColor', S.colors(ds(k),:), 'EdgeColor', [0 0 0], 'LineWidth', 0.5); end
     set(ax, 'XTick', 1:nA-1, 'XTickLabel', {D(2:end).abbrev}, 'XLim', [0.4 nA-0.4]);
     line(ax, get(ax,'XLim'), [0 0], 'Color', [0 0 0], 'LineWidth', 0.75, 'HandleVisibility','off');
+    % Absolute change printed on each bar alongside the percentage scale.
+    % Room for the labels is added only on the side(s) where bars end.
+    yl = get(ax,'YLim'); pad = 0.26*(yl(2)-yl(1));
+    set(ax,'YLim',[yl(1)-pad*any(M(:) < 0), yl(2)+pad*any(M(:) > 0)]);
+    yl = get(ax,'YLim'); gap = 0.012*(yl(2)-yl(1));
+    if p == 1, fmt = '%+.2f'; else, fmt = '%+.1f'; end
+    for k = 1:3
+        % Exact bar centers from MATLAB (XEndPoints); fixed offsets elsewhere.
+        if isprop(hb(k), 'XEndPoints'), xc = get(hb(k), 'XEndPoints');
+        else, xc = (1:(nA-1)) + (k - 2)*(0.85/3); end
+        for g = 1:(nA-1)
+            if M(g,k) >= 0, ha = 'left'; yk = M(g,k) + gap; else, ha = 'right'; yk = M(g,k) - gap; end
+            text(ax, xc(g), yk, sprintf(fmt, A(g,k)), 'Rotation', 90, ...
+                 'HorizontalAlignment', ha, 'VerticalAlignment', 'middle', ...
+                 'FontSize', 6.5, 'Clipping', 'on');
+        end
+    end
     if p == 1, ylabel(ax,'CFR change vs untreated (%)');
         legend(ax, hb, S.labels(ds), 'Location','northwest','Box','off','FontSize',9);
     else, ylabel(ax,'IMR change vs untreated (%)'); end
@@ -178,7 +199,7 @@ for p = 1:2
         if p == 1, M(a,s) = R(a,s).o.CFR; else, M(a,s) = R(a,s).o.IMR; end
     end, end
     imagesc(ax, M); colormap(ax, qsp.cmap(256)); cb = colorbar(ax);
-    if p == 1, ylabel(cb,'CFR'); fmt = '%.2f'; else, ylabel(cb,'IMR (U)'); fmt = '%.0f'; end
+    if p == 1, ylabel(cb,'CFR (model)'); fmt = '%.2f'; else, ylabel(cb,'IMR (model U)'); fmt = '%.0f'; end
     cl = get(ax,'CLim');
     for a = 1:nA, for s = 1:S.n
         tc = [1 1 1]; if (M(a,s)-cl(1))/(cl(2)-cl(1)) > 0.6, tc = [0 0 0]; end

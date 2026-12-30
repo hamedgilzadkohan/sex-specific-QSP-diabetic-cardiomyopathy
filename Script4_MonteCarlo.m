@@ -137,7 +137,7 @@ qsp.write_csv(fullfile(outdir,'MC_Comparison.csv'), hdr, rows);
 
 %% Figure S1 -- distributions (paired design): exact IQR box, 2.5-97.5 whiskers, median, nominal
 X = MC.paired.X;
-labs = {'CFR','IMR (U)','E/e'' (model units)','PGC-1\alpha (model units)','Ceramide (\muM)','Multi-endpoint index'};
+labs = {'CFR (model)','IMR (model U)','E/e'' (model units)','PGC-1\alpha (model units)','Ceramide (\muM)','Multi-endpoint index'};
 thr  = {[2.5 2.0 1.5], [25 40], [14 15], [], 6, 1.5};
 sty  = {{'--',':','-.'}, {'--','-.'}, {':','--'}, {}, {'-.'}, {'-.'}};
 h = qsp.fig(6.8);
@@ -175,8 +175,8 @@ for k = 1:2
     set(ax,'XTick',1:S.n,'XTickLabel',S.labels,'XLim',[0.4 S.n+0.6]);
     if exist('OCTAVE_VERSION','builtin') == 0, set(ax,'XTickLabelRotation',45); end
     yl = get(ax,'YLim'); set(ax,'YLim',[0 yl(2)]);
-    if k == 1, ylabel(ax,'CFR'); qsp.hline(ax,2.5,'--'); qsp.hline(ax,2.0,':'); qsp.hline(ax,1.5,'-.');
-    else, ylabel(ax,'IMR (U)'); qsp.hline(ax,25,'--'); qsp.hline(ax,40,'-.'); end
+    if k == 1, ylabel(ax,'CFR (model)'); qsp.hline(ax,2.5,'--'); qsp.hline(ax,2.0,':'); qsp.hline(ax,1.5,'-.');
+    else, ylabel(ax,'IMR (model U)'); qsp.hline(ax,25,'--'); qsp.hline(ax,40,'-.'); end
     qsp.pos(ax, PA{k}); qsp.letter(ax, char('A'+k-1));
 end
 qsp.save_fig(h, figdir, 'Figure_S2_MonteCarlo_Intervals');

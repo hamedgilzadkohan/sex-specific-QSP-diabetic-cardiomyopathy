@@ -1,4 +1,4 @@
-# Sex-Specific QSP Model of Diabetic Cardiomyopathy — model v2.0
+# Sex-Specific QSP Model of Diabetic Cardiomyopathy — model v2.0, code release v2.1
 
 MATLAB code for the three-layer, 19-equation quantitative systems pharmacology (QSP) model of diabetic cardiomyopathy and coronary microvascular dysfunction in six sex–disease states (F-Pre-H, F-Pre-T2DM, F-Post-H, F-Post-T2DM, M-H, M-T2DM).
 
@@ -73,6 +73,30 @@ MATLAB code for the three-layer, 19-equation quantitative systems pharmacology (
   - the Statistics Toolbox is no longer needed.
 - A hierarchical, mutually exclusive CMD classification is applied everywhere (`qsp.classify`).
 - Figures are 7 in wide with 10-pt text, panel letters and a colorblind-safe palette.
-- The literature-evidence workbook (`Layer1_Parameters.xlsx`) is not part of v2.0. The literature calibration targets are listed in Supplemental Table S2.
+- The literature-evidence workbook (`Layer1_Parameters.xlsx`) is not part of v2.0 or v2.1. The literature calibration targets are listed in Supplemental Table S2.
 
 All parameter values are assumed values adjusted manually to approximate literature-reported ranges. They are not direct measurements; see Supplemental Tables S1A–S1B.
+
+## Changes in code release v2.1 (presentation only)
+
+The model itself (equations, parameters, initial conditions, classification rules) is unchanged and is still
+model v2.0, which is why the script headers and `results/run_log.txt` say "model v2.0". Release v2.1 is the
+same model with updated figure presentation.
+
+v2.1 changes **plotting code only**. No equation, parameter, initial condition, or
+classification rule was modified, so every exported value is identical to v2.0 and
+`run_all.m` passes the same 123 numerical checks.
+
+| File | Change |
+|---|---|
+| `+qsp/hline.m` | Reference thresholds drawn in gray, so clinical reference values are visually distinct from modeled outputs. |
+| `Script1_Baseline.m` | Axis labels `CFR` → `CFR (model)`, `IMR (U)` → `IMR (model U)` (Figures 4, S5–S8, S11). |
+| `Script2_Interventions.m` | Same axis labels (Figures 1, 2, S3); Figure 3 now prints the absolute change on each bar alongside the percentage scale. |
+| `Script4_MonteCarlo.m` | Same axis labels (Figures S1, S2). |
+
+`Script3_Sensitivity.m` and `Script5_ParameterSwap.m` are unchanged: they plot
+dimensionless sensitivity indices and decomposition shares, not CFR or IMR values.
+
+These changes respond to reviewer comments that modeled CFR and IMR must be
+distinguished from clinically measured values, and that absolute changes should be
+shown alongside percentage changes.

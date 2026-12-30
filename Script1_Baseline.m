@@ -61,8 +61,8 @@ spec = { 'PGC1a_rel','PGC-1\alpha (fold F-Pre-H)', [], {};
          'Cer',      'Ceramide (\muM)', 6, {'-.'};
          'ColX',     'Collagen X-link (model units)', [], {};
          'Ee',       'E/e'' (model units)', [14 15], {':','--'};
-         'CFR',      'CFR', [2.5 2.0 1.5], {'--',':','-.'};
-         'IMR',      'IMR (U)', [25 40], {'--','-.'};
+         'CFR',      'CFR (model)', [2.5 2.0 1.5], {'--',':','-.'};
+         'IMR',      'IMR (model U)', [25 40], {'--','-.'};
          'CMD_L3',   'Layer 3 composite index', [], {} };
 L = 'ABCDEFGHI';
 for k = 1:9
@@ -100,15 +100,15 @@ qsp.save_fig(h, figdir, 'Figure_S6_Layer2_SteadyState');
 tc_spec = { 13, 'E/e'' (model units)', [14 15], {':','--'};
             11, 'Ceramide (\muM)', 6, {'-.'} };
 qsp.tc_fig(tc_spec, tgrid, TC, S, figdir, 'Figure_S7_Layer2_TimeCourses');
-tc_spec = { 17, 'CFR', [2.5 2.0 1.5], {'--',':','-.'};
-            18, 'IMR (U)', [25 40], {'--','-.'} };
+tc_spec = { 17, 'CFR (model)', [2.5 2.0 1.5], {'--',':','-.'};
+            18, 'IMR (model U)', [25 40], {'--','-.'} };
 qsp.tc_fig(tc_spec, tgrid, TC, S, figdir, 'Figure_S8_Layer3_TimeCourses');
 
 %% Figure S11 -- Layer 3 steady states
 h = qsp.fig(6.5);
 spec = { 'NO','NO (\muM)', [], {}; 'ET1','ET-1 (model units)', [], {};
          'MRes','Microvasc. resistance (model units)', [], {};
-         'CFR','CFR', [2.5 2.0 1.5], {'--',':','-.'}; 'IMR','IMR (U)', [25 40], {'--','-.'};
+         'CFR','CFR (model)', [2.5 2.0 1.5], {'--',':','-.'}; 'IMR','IMR (model U)', [25 40], {'--','-.'};
          'WS','Wall stress (model units)', [], {} };
 for k = 1:6
     ax = subplot(2,3,k); qsp.bars(ax, gv(spec{k,1}), S, spec{k,2}, '');
